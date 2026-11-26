@@ -13,7 +13,7 @@ All tools come from the `thesia` MCP server. The first call asks the user to sig
 
 | The user has | Call |
 |---|---|
-| 2 to 5 headlines, lines of copy, pages, images or videos to compare quickly | `thesia_read` |
+| 2 to 5 headlines, lines of copy, pages or images to compare quickly | `thesia_read` |
 | One page to check for friction | `thesia_audit_site` |
 | A decision in plain words, such as "29 or 39 euros?" | `thesia_plan_study` |
 | A known research method and its inputs | `thesia_list_capabilities`, then `thesia_run_study` |
@@ -33,7 +33,7 @@ Report each variant's predicted action rate, its lift over the control and which
 
 ## Page audits
 
-`thesia_audit_site` checks one page. Always pass `scope: {"mode": "page", "value": "<the same URL>"}` so simulated visitors stay on the page the user gave. Without it, visitors may move across the whole domain. Pass `audience`, `focus` or `objective` when the user names them. Leave `num_agents` at its default unless the user asks for more, and quote a bigger audit with `thesia_estimate` (kind `audit`) first.
+`thesia_audit_site` checks one page. Simulated visitors stay on the URL you pass. Only pass `scope` (mode `path` or `site`) when the user asks to cover more of the site. Pass `audience`, `focus` or `objective` when the user names them. Leave `num_agents` at its default unless the user asks for more, and quote a bigger audit with `thesia_estimate` (kind `audit`) first.
 
 Audits look at a single page. They do not log in, fill forms or walk a multi-step checkout.
 

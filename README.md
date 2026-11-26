@@ -42,7 +42,7 @@ Instant reads count against your plan's monthly read allowance. Audits, studies 
 
 ## Data and privacy
 
-Thesia receives only what a tool call sends: the URL, copy, audience description or files you choose to test. It does not read your Claude conversations, memory or other files. See the [Aetherya Privacy Policy](https://aetherya.ai/privacy).
+Thesia receives only what a tool call sends: the URL, copy, audience description or files you choose to test. It does not read your Claude conversations, memory or other files. See section 15 of the [Thesia Privacy Policy](https://thesia.aetherya.ai/privacy#ai-assistants).
 
 ## Disconnect
 

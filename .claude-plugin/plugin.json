@@ -1,6 +1,6 @@
 {
   "name": "thesia",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Test copy, pages, pricing, posts and creatives on a simulated audience before they reach real people, then get a short decision brief.",
   "author": {
     "name": "Aetherya",
@@ -19,5 +19,5 @@
     "decision brief",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://aetherya.ai/privacy"
+  "privacyPolicyUrl": "https://thesia.aetherya.ai/privacy#ai-assistants"
 }

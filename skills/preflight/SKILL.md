@@ -22,7 +22,7 @@ If the user has a single version of the copy, ask for an alternative or offer to
 ## 2. Run the smallest check that answers it
 
 - **Copy, headlines or two versions of a page:** `thesia_read` with the variants, `market`, `where` and `target_action`.
-- **One live page:** `thesia_audit_site` with the URL and `scope: {"mode": "page", "value": "<the same URL>"}`. Use the default number of visitors.
+- **One live page:** `thesia_audit_site` with the URL. Use the default number of visitors.
 - **A post or email:** `thesia_estimate` (kind `post`), then `thesia_simulate_post` once the user accepts the cost.
 - **Banners or thumbnails:** `thesia_compare_creatives`, which quotes the cost before spending.
 
