@@ -1,0 +1,23 @@
+{
+  "name": "thesia",
+  "version": "1.1.0",
+  "description": "Test copy, pages, pricing, posts and creatives on a simulated audience before they reach real people, then get a short decision brief.",
+  "author": {
+    "name": "Aetherya",
+    "url": "https://aetherya.ai"
+  },
+  "homepage": "https://thesia.aetherya.ai/docs/claude",
+  "repository": "https://github.com/aetherya-ai/thesia-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "thesia",
+    "simulation",
+    "audience",
+    "copy testing",
+    "ux audit",
+    "pricing",
+    "decision brief",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://aetherya.ai/privacy"
+}

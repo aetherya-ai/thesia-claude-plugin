@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "thesia": {
+      "type": "http",
+      "url": "https://mcp.aetherya.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "thesia",
+  "owner": {
+    "name": "Aetherya",
+    "url": "https://aetherya.ai"
+  },
+  "plugins": [
+    {
+      "name": "thesia",
+      "description": "Test copy, pages, pricing, posts and creatives on a simulated audience before they reach real people, then get a short decision brief.",
+      "source": "./"
+    }
+  ],
+  "description": "Thesia plugin for Claude Code, made by Aetherya."
+}
